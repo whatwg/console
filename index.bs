@@ -571,8 +571,8 @@ representation of an object judged to be maximally useful and informative.
 
 <h3 id="reporting-warnings">Reporting warnings to the console</h3>
 
-To <dfn export>report a warning to the console</dfn> given a generic description of a warning
-|description|, implementations must run these steps:
+To <dfn export>report a warning to the console</dfn> given |description| (a generic description
+of a warning), implementations must run these steps:
 
 1. Let |warning| be an <a>implementation-defined</a> string derived from |description|.
 1. Perform <a abstract-op>Printer</a>("reportWarning", « |warning| »).
