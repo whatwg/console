@@ -2,8 +2,7 @@
 Group: WHATWG
 H1: Console
 Shortname: console
-Text Macro: TWITTER consolelog
-Text Macro: LATESTRD 2024-12
+Text Macro: LATESTRD 2026-12
 Abstract: This specification defines APIs for console debugging facilities.
 Translation: ja https://triple-underscore.github.io/console-ja.html
 Translation: zh-Hans https://htmlspecs.com/console/
